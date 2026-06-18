@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# Runtime state is generated locally; tests use tempdirs, not this dir.
+.agentbridge/
+
+# Local-only Claude Code permission overrides (machine-specific paths).
+.claude/settings.local.json

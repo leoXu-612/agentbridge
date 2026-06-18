@@ -1,0 +1,14 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AgentBridge Claim",
+  "type": "object",
+  "required": ["task_id", "agent", "claimed_at", "lease_until", "run_id"],
+  "additionalProperties": false,
+  "properties": {
+    "task_id": { "type": "string" },
+    "agent": { "type": "string" },
+    "claimed_at": { "type": "string" },
+    "lease_until": { "type": "string" },
+    "run_id": { "type": "string" }
+  }
+}
